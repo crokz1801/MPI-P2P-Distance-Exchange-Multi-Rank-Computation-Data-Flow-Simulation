@@ -1,0 +1,80 @@
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968033] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968033] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968107] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968107] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968181] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968181] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968255] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968255] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968329] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968329] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968403] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968403] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968477] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968477] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn25
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968551] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968551] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn25
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968625] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968625] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
+--------------------------------------------------------------------------
+WARNING: There was an error initializing an OpenFabrics device.
+
+  Local host:   rdcn26
+  Local device: mlx5_0
+--------------------------------------------------------------------------
+[rdcn25:968699] 31 more processes have sent help message help-mpi-btl-openib.txt / error in device init
+[rdcn25:968699] Set MCA parameter "orte_base_help_aggregate" to 0 to see all help / error messages
